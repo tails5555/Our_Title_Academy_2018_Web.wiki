@@ -1,2 +1,2 @@
-- home
-- index_page
+- [home](https://github.com/tails5555/Our_Title_Academy_2018_Web/wiki)
+- [index_page](https://github.com/tails5555/Our_Title_Academy_2018_Web/wiki/Index_Page)
