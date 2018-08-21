@@ -1,1 +1,1 @@
-Index Page에 대한 설명입니다.
+![index_page](https://github.com/tails5555/Our_Title_Academy_2018_Web/blob/master/image/web_preview/index_page.png)
