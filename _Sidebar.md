@@ -8,4 +8,4 @@
 > - [Today Rank]
 >
 > Request View
-> - [Category Search]
+> - [Category Search](https://github.com/tails5555/Our_Title_Academy_2018_Web/wiki/Category-Search)
