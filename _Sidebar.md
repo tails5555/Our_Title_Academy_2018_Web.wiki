@@ -1,2 +1,3 @@
-- [home](https://github.com/tails5555/Our_Title_Academy_2018_Web/wiki)
-- [index_page](https://github.com/tails5555/Our_Title_Academy_2018_Web/wiki/Index_Page)
+- [HOME](https://github.com/tails5555/Our_Title_Academy_2018_Web/wiki)
+### Our Title Academy Menu
+- [Main Page](https://github.com/tails5555/Our_Title_Academy_2018_Web/wiki/Index_Page)
