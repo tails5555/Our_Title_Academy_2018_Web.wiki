@@ -1,5 +1,8 @@
 # 우리들의 제목학원 2018 - Web Client with React.js + Redux
 
+
+![ota_application_description](https://github.com/tails5555/Our_Title_Academy_2018_Web/blob/master/image/ota_application_description.png)
+
 ## Issues
 
 - 2017 겨울방학, 2018 여름방학 React.js 특강 수업 내용을 토대로 Web Application 을 제작합니다.
