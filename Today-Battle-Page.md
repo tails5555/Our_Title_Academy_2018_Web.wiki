@@ -1,0 +1,1 @@
+![today_battle](https://github.com/tails5555/Our_Title_Academy_2018_Web/blob/master/image/web_preview/today_battle.png)
