@@ -1,0 +1,1 @@
+![my_request_statistic](https://github.com/tails5555/Our_Title_Academy_2018_Web/blob/master/image/web_preview/my_request_statistic_page.png)
